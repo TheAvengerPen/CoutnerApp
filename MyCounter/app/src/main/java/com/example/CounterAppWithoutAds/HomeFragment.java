@@ -1,4 +1,4 @@
-package com.example.mycounter;
+package com.example.CounterAppWithoutAds;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -12,7 +12,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
-import com.example.mycounter.placeholder.Counter;
+import com.example.CounterAppWithoutAds.placeholder.Counter;
 
 import java.util.ArrayList;
 

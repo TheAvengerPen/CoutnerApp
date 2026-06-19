@@ -1,4 +1,4 @@
-package com.example.mycounter;
+package com.example.CounterAppWithoutAds;
 
 import android.content.SharedPreferences;
 import android.os.Bundle;
@@ -20,7 +20,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 import android.widget.ToggleButton;
 
-import com.example.mycounter.placeholder.Counter;
+import com.example.CounterAppWithoutAds.placeholder.Counter;
 
 public class CounterFragment extends Fragment {
     Button btnAdd, btnSub, btnRest;

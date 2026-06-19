@@ -15,7 +15,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:name="com.example.mycounter.CounterFragment"
+        android:name="com.example.CounterAppWithoutAds.CounterFragment"
         tools:layout="@layout/fragment_counter"/>
 
 

@@ -1,4 +1,4 @@
-package com.example.mycounter;
+package com.example.CounterAppWithoutAds;
 
 public enum ScreensEnum{
     HOMESCREEN,

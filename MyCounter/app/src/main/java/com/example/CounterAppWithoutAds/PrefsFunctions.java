@@ -1,14 +1,12 @@
-package com.example.mycounter;
+package com.example.CounterAppWithoutAds;
 
 import android.content.Context;
 import android.content.SharedPreferences;
 
-import com.example.mycounter.placeholder.Counter;
+import com.example.CounterAppWithoutAds.placeholder.Counter;
 
-import java.lang.reflect.Array;
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.List;
 import java.util.Random;
 
 public class PrefsFunctions {

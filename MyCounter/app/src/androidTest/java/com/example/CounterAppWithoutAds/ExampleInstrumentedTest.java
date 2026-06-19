@@ -1,4 +1,4 @@
-package com.example.mycounter;
+package com.example.CounterAppWithoutAds;
 
 import android.content.Context;
 

@@ -1,4 +1,4 @@
-package com.example.mycounter;
+package com.example.CounterAppWithoutAds;
 
 public interface OnFragmentChangeListener{
     void changeFragment(ScreensEnum screenToSwitchTo, String counterID);

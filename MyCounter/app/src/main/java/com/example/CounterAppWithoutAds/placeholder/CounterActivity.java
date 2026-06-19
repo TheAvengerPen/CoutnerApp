@@ -1,4 +1,4 @@
-package com.example.mycounter.placeholder;
+package com.example.CounterAppWithoutAds.placeholder;
 
 import android.os.Bundle;
 
@@ -8,7 +8,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.example.mycounter.R;
+import com.example.CounterAppWithoutAds.R;
 
 public class CounterActivity extends AppCompatActivity {
 

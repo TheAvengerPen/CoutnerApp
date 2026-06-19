@@ -1,4 +1,4 @@
-package com.example.mycounter.placeholder;
+package com.example.CounterAppWithoutAds.placeholder;
 
     public class Counter {
         public String id;

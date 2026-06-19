@@ -1,4 +1,4 @@
-package com.example.mycounter;
+package com.example.CounterAppWithoutAds;
 
 import static android.view.View.INVISIBLE;
 
@@ -12,8 +12,8 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.TextView;
 
-import com.example.mycounter.placeholder.Counter;
-import com.example.mycounter.databinding.CounterItemBinding;
+import com.example.CounterAppWithoutAds.placeholder.Counter;
+import com.example.CounterAppWithoutAds.databinding.CounterItemBinding;
 
 import java.util.List;
 
